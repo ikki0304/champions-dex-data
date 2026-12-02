@@ -5,6 +5,7 @@ import { fetchText, fetchJson, stripTags, decodeEntities, strictCode, makeMember
 
 const MAIN = 'https://victoryroad.pro/champions-replica/';
 const PREV_PAGES = [
+  { url: 'https://victoryroad.pro/champions-replica-m-c/', regulation: 'M-C' }, // expected archive once VR moves its main table to M-D (404 is tolerated)
   { url: 'https://victoryroad.pro/champions-replica-m-b/', regulation: 'M-B' },
   { url: 'https://victoryroad.pro/champions-replica-m-a/', regulation: 'M-A' },
 ];

@@ -1,8 +1,8 @@
 {
- "version": "auto-20261202-0222",
- "updatedAt": "2026-12-02T02:22:10.513Z",
- "lastChangedAt": "2026-12-02T02:22:10.513Z",
- "regulationCurrent": "M-C",
+ "version": "auto-20261202-0557",
+ "updatedAt": "2026-12-02T05:57:24.003Z",
+ "lastChangedAt": "2026-12-02T05:57:24.003Z",
+ "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
   "sourcesOk": 4,

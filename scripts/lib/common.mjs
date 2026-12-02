@@ -8,6 +8,7 @@ export const REGULATIONS = Object.freeze([
   { id: 'M-A', start: '2026-04-08T02:00:00Z', endExclusive: '2026-06-17T02:00:00Z' },
   { id: 'M-B', start: '2026-06-17T02:00:00Z', endExclusive: '2026-09-09T02:00:00Z' },
   { id: 'M-C', start: '2026-09-09T02:00:00Z', endExclusive: '2026-12-02T02:00:00Z' }, // ends 2 Dec 2026 01:59 UTC
+  { id: 'M-D', start: '2026-12-02T02:00:00Z', endExclusive: '2027-03-03T02:00:00Z' }, // official: 2 Dec 2026 02:00 UTC – 3 Mar 2027 01:59 UTC (champions-news page 878)
 ]);
 
 /** Regulation window containing `date` (Date | ISO string | YYYY-MM-DD), or null when outside every known window. */
@@ -50,6 +51,8 @@ export function speciesKey(value) {
   key = key.replace(/-(eternal|masterpiece|teatime)$/, '');
   key = key.replace(/^eternal-(floette)$/, '$1');
   key = key.replace(/-(f|m|female|male)$/, '');
+  key = key.replace(/^(curly|droopy|stretchy)-tatsugiri$/, 'tatsugiri').replace(/^tatsugiri-(curly|droopy|stretchy)(-form)?$/, 'tatsugiri');
+  key = key.replace(/^greninja-(battle-bond|bond)$/, 'greninja');
   return key;
 }
 export const speciesSetKey = members => (members || []).map(m => speciesKey(m && m.species)).sort().join('|');
@@ -69,7 +72,10 @@ export function normalizeSpecies(raw) {
     const plainBase = base.replace(/^Paldean\s+/i, '');
     const reg = q.match(/^(Hisui|Alola|Galar|Paldea)(?:n|an)?$/i);
     const gender = q.match(/^(Female|Male)$/i);
-    if (reg) name = `${base}-${reg[1]}`;
+    const tatsu = /^Tatsugiri$/i.test(plainBase) && q.match(/^(Curly|Droopy|Stretchy)(?: Form)?$/i);
+    if (tatsu) name = `${tatsu[1][0].toUpperCase()}${tatsu[1].slice(1).toLowerCase()} Tatsugiri`;
+    else if (/^Greninja$/i.test(base) && /^(Battle )?Bond$/i.test(q)) name = 'Greninja (Battle Bond)';
+    else if (reg) name = `${base}-${reg[1]}`;
     else if (gender) name = /^(Indeedee|Basculegion|Meowstic)$/i.test(base) ? `${base}-${gender[1][0].toUpperCase()}` : base;
     else if (/^(Heat|Wash|Frost|Fan|Mow)$/i.test(q) && /^Rotom$/i.test(base)) name = `Rotom-${q}`;
     else if (/^Combat Breed$/i.test(q)) name = `Paldean ${plainBase}`;
@@ -100,6 +106,10 @@ export function normalizeSpecies(raw) {
   if (/^Vivillon\b/i.test(name)) name = 'Vivillon';
   if (/^Floette[\s-]Eternal$/i.test(name)) name = 'Eternal Floette';
   if (/^Mega Meowstic[\s-](F|M)$/i.test(name)) name = 'Mega Meowstic';
+  // Regulation M-D: Tatsugiri forms -> roster names ("Droopy Tatsugiri"); plain "Tatsugiri" is left as-is (Showdown default = Curly).
+  m = name.match(/^(Mega\s+)?Tatsugiri[\s-](Curly|Droopy|Stretchy)(?:[\s-]Form)?$/i) || name.match(/^(Mega\s+)?(Curly|Droopy|Stretchy)[\s-]Tatsugiri$/i);
+  if (m) name = m[1] ? `Mega Tatsugiri (${m[2][0].toUpperCase()}${m[2].slice(1).toLowerCase()} Form)` : `${m[2][0].toUpperCase()}${m[2].slice(1).toLowerCase()} Tatsugiri`;
+  if (/^Greninja[\s-](Bond|Battle[\s-]Bond)$/i.test(name)) name = 'Greninja (Battle Bond)';
   return name;
 }
 
