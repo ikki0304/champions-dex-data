@@ -1,7 +1,7 @@
 {
- "version": "auto-20261204-0754",
- "updatedAt": "2026-12-04T07:54:23.170Z",
- "lastChangedAt": "2026-12-04T07:54:23.170Z",
+ "version": "auto-20261204-2048",
+ "updatedAt": "2026-12-04T20:48:21.171Z",
+ "lastChangedAt": "2026-12-04T20:48:21.171Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -72036,7 +72036,7 @@
     "url": "https://pokefeed.app/teams/mega-camerupt-trick-room"
    },
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-04",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -73976,6 +73976,91 @@
    "lastSeen": "2026-12-04",
    "dataTier": "B",
    "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "BHNK3H6UVO",
+   "title": "Mega Latios Gambit",
+   "creator": "FH ch Cannan",
+   "format": "doubles",
+   "regulation": "M-D",
+   "archetype": "Rain, Tailwind",
+   "members": [
+    {
+     "species": "Archaludon",
+     "item": "Assault Vest",
+     "ability": "Stamina",
+     "moves": [
+      "Flash Cannon",
+      "Dragon Pulse",
+      "Aura Sphere",
+      "Electro Shot"
+     ]
+    },
+    {
+     "species": "Pelipper",
+     "item": "Damp Rock",
+     "ability": "Drizzle",
+     "moves": [
+      "Hurricane",
+      "Tailwind",
+      "Wide Guard",
+      "Hydro Pump"
+     ]
+    },
+    {
+     "species": "Mega Latios",
+     "item": "Latiosite",
+     "ability": "Levitate",
+     "moves": [
+      "Luster Purge",
+      "Draco Meteor",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Dondozo",
+     "item": "Sitrus Berry",
+     "ability": "Unaware",
+     "moves": [
+      "Wave Crash",
+      "Order Up",
+      "Earthquake",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Mega Tatsugiri",
+     "item": "Tatsugirinite",
+     "ability": "Commander",
+     "moves": [
+      "Protect",
+      "Draco Meteor",
+      "Icy Wind",
+      "Muddy Water"
+     ]
+    },
+    {
+     "species": "Basculegion",
+     "item": "Mystic Water",
+     "ability": "Adaptability",
+     "moves": [
+      "Last Respects",
+      "Aqua Jet",
+      "Wave Crash",
+      "Protect"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "ReplicaDex",
+    "url": "https://replicadex.com.br/"
+   },
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
   }
  ]
 }
