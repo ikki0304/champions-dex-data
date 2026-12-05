@@ -1,7 +1,7 @@
 {
- "version": "auto-20261205-0743",
- "updatedAt": "2026-12-05T07:43:05.487Z",
- "lastChangedAt": "2026-12-05T07:43:05.487Z",
+ "version": "auto-20261205-2027",
+ "updatedAt": "2026-12-05T20:27:21.039Z",
+ "lastChangedAt": "2026-12-05T20:27:21.039Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -74142,6 +74142,90 @@
     "url": "https://pokefeed.app/teams/scarfchomp-and-mheatran-with-snow"
    },
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
+  },
+  {
+   "code": "LPR33FUL86",
+   "title": "Heatran + sand Hyper offense",
+   "creator": "wyvern450",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Tyranitar",
+     "item": "Tyranitarite",
+     "ability": "Sand Stream",
+     "moves": [
+      "Rock Slide",
+      "Protect",
+      "Knock Off",
+      "Dragon Dance"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Heatranite",
+     "ability": "Flash Fire",
+     "moves": [
+      "Heat Wave",
+      "Flash Cannon",
+      "Earth Power",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Choice Band",
+     "ability": "Rough Skin",
+     "moves": [
+      "Dragon Claw",
+      "Rock Slide",
+      "Poison Jab",
+      "Stomping Tantrum"
+     ]
+    },
+    {
+     "species": "Latios",
+     "item": "Roseli Berry",
+     "ability": "Levitate",
+     "moves": [
+      "Tailwind",
+      "Luster Purge",
+      "Mystical Fire",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "Wood Hammer",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Houndstone",
+     "item": "Life Orb",
+     "ability": "Sand Rush",
+     "moves": [
+      "Last Respects",
+      "Protect",
+      "Ally Switch",
+      "Will-O-Wisp"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/heatran-sand-hyper-offense"
+   },
+   "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-05",
    "dataTier": "A",
    "regulationBasis": "source-label"
