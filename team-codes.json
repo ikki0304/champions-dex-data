@@ -1,7 +1,7 @@
 {
- "version": "auto-20261208-0157",
- "updatedAt": "2026-12-08T01:57:47.686Z",
- "lastChangedAt": "2026-12-08T01:57:47.686Z",
+ "version": "auto-20261208-1819",
+ "updatedAt": "2026-12-08T18:19:59.472Z",
+ "lastChangedAt": "2026-12-08T18:19:59.472Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -72791,7 +72791,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/3N4V9JMT4K"
    },
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
