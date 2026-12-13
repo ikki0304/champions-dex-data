@@ -1,6 +1,136 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-13T04:23:05.443Z",
+   "finishedAt": "2026-12-13T04:26:07.911Z",
+   "durationMs": 182433,
+   "mode": "full",
+   "sourcesOk": 3,
+   "sources": {
+    "OP.GG": {
+     "ok": true,
+     "candidates": 447,
+     "ms": 182369,
+     "stats": {
+      "pages": 85,
+      "builds": 838,
+      "withCodes": 447,
+      "sampleBuildsSkipped": 391,
+      "invalidCodes": 0,
+      "unmappedNames": [
+       "pokemon:mr.-rime"
+      ]
+     },
+     "newTeams": 2
+    },
+    "ReplicaDex": {
+     "ok": false,
+     "error": "HTTP 429 https://replicadex.com.br/"
+    },
+    "Victory Road": {
+     "ok": true,
+     "candidates": 301,
+     "ms": 32082,
+     "stats": {
+      "pagesFetched": 18,
+      "eventPages": 15,
+      "teams": 301,
+      "pastesFetched": 7,
+      "pastesMerged": 4,
+      "pasteSpeciesMismatch": 3,
+      "mismatchSamples": [
+       {
+        "code": "X9G48T91TN",
+        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
+        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
+       },
+       {
+        "code": "GMHVD1A3NJ",
+        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
+        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
+       },
+       {
+        "code": "SDPPTBSSRA",
+        "table": "floette|garchomp|incineroar|kingambit|sinistcha|sneasler",
+        "paste": "basculegion|charizard|floette|garchomp|kingambit|whimsicott"
+       }
+      ],
+      "pasteErrors": 0
+     }
+    },
+    "PokeFeed": {
+     "ok": true,
+     "candidates": 8,
+     "ms": 2680,
+     "stats": {
+      "listingPages": 1,
+      "codedTeams": 8,
+      "detailPages": 0,
+      "detailErrors": 0,
+      "seenOnly": 8
+     }
+    }
+   },
+   "totals": {
+    "before": 943,
+    "after": 945,
+    "newTeams": 2,
+    "teamsUpdated": 754,
+    "enrichedToTierA": 0,
+    "tierA": 842,
+    "tierB": 103
+   },
+   "newCodes": [
+    "M9M8PQVHM9",
+    "TM9E0GKSBV"
+   ],
+   "enrichedCodes": [],
+   "speciesConflicts": [
+    "8VKWQD0WJW",
+    "H2Y0AHEANJ",
+    "NJL0MF64DS",
+    "W3PQAKPXKG",
+    "643GV6RKSF",
+    "NORMAL1011",
+    "PW5W1J2MF9",
+    "B7LK0WPUYS",
+    "HQEP3LP5EW",
+    "PYYR9M1S88",
+    "KYJWPXPABC",
+    "D2C1T8JTQ3",
+    "3NNT3Y08ET",
+    "7TDCARKA8D",
+    "VK31AA8YGX",
+    "N3VXFX66R6",
+    "6MFLTTBCUK",
+    "NKPBK2NB9F",
+    "4Q6DJT4HU4",
+    "7M4V58E5AE",
+    "N6X17MAPSL",
+    "KPP69E1DEG",
+    "A3L0SDWV6B",
+    "K1202A1001",
+    "2KAK138662",
+    "R0CRRTR2TD",
+    "UF9F0A0Q5U",
+    "2RXMWHC1PF",
+    "2LMXA2MAXR",
+    "NPV82YYXUH",
+    "6P77B33MR3",
+    "N1EMJYV6EM",
+    "LBA4A11JH1",
+    "A0U1JW51WM",
+    "QFAWMOYESV",
+    "48MMFUVAN8",
+    "2480248024",
+    "HAR528Q6M9"
+   ],
+   "invalidCandidates": 0,
+   "speciesRenamed": 0,
+   "regulationCurrent": "M-D",
+   "warnings": []
+  },
+  {
    "startedAt": "2026-12-12T09:31:27.211Z",
    "finishedAt": "2026-12-12T09:31:47.135Z",
    "durationMs": 19892,
@@ -2536,93 +2666,6 @@
     "after": 890,
     "newTeams": 0,
     "teamsUpdated": 319,
-    "enrichedToTierA": 0,
-    "tierA": 790,
-    "tierB": 100
-   },
-   "newCodes": [],
-   "enrichedCodes": [],
-   "speciesConflicts": [],
-   "invalidCandidates": 0,
-   "speciesRenamed": 0,
-   "regulationCurrent": "M-C",
-   "warnings": []
-  },
-  {
-   "startedAt": "2026-11-24T22:24:50.966Z",
-   "finishedAt": "2026-11-24T22:25:10.254Z",
-   "durationMs": 19254,
-   "mode": "incremental",
-   "sourcesOk": 4,
-   "sources": {
-    "OP.GG": {
-     "ok": true,
-     "candidates": 4,
-     "ms": 2490,
-     "stats": {
-      "pages": 2,
-      "builds": 20,
-      "withCodes": 4,
-      "sampleBuildsSkipped": 16,
-      "invalidCodes": 0,
-      "unmappedNames": []
-     }
-    },
-    "ReplicaDex": {
-     "ok": true,
-     "candidates": 125,
-     "ms": 859,
-     "stats": {
-      "objects": 128,
-      "teams": 125,
-      "skipped": 3,
-      "note": "ReplicaDex labels all teams M-A; label kept as published"
-     }
-    },
-    "Victory Road": {
-     "ok": true,
-     "candidates": 164,
-     "ms": 19168,
-     "stats": {
-      "pagesFetched": 12,
-      "eventPages": 11,
-      "teams": 164,
-      "pastesFetched": 3,
-      "pastesMerged": 1,
-      "pasteSpeciesMismatch": 2,
-      "mismatchSamples": [
-       {
-        "code": "X9G48T91TN",
-        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
-        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
-       },
-       {
-        "code": "GMHVD1A3NJ",
-        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
-        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
-       }
-      ],
-      "pasteErrors": 0
-     }
-    },
-    "PokeFeed": {
-     "ok": true,
-     "candidates": 39,
-     "ms": 8383,
-     "stats": {
-      "listingPages": 4,
-      "codedTeams": 39,
-      "detailPages": 0,
-      "detailErrors": 0,
-      "seenOnly": 39
-     }
-    }
-   },
-   "totals": {
-    "before": 890,
-    "after": 890,
-    "newTeams": 0,
-    "teamsUpdated": 0,
     "enrichedToTierA": 0,
     "tierA": 790,
     "tierB": 100
