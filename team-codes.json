@@ -1,7 +1,7 @@
 {
- "version": "auto-20261213-0423",
- "updatedAt": "2026-12-13T04:23:05.442Z",
- "lastChangedAt": "2026-12-13T04:23:05.442Z",
+ "version": "auto-20261213-2130",
+ "updatedAt": "2026-12-13T21:30:10.039Z",
+ "lastChangedAt": "2026-12-13T21:30:10.039Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -76914,6 +76914,90 @@
    "lastSeen": "2026-12-13",
    "dataTier": "B",
    "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "9BF5P2TXT4",
+   "title": "Mega golurk? (and M Dragonite anti meta)",
+   "creator": "greedentvgc",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Dragonite",
+     "item": "Dragoninite",
+     "ability": "Multiscale",
+     "moves": [
+      "Haze",
+      "Tailwind",
+      "Ice Beam",
+      "Draco Meteor"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "moves": [
+      "Protect",
+      "Fake Out",
+      "Dire Claw",
+      "Close Combat"
+     ]
+    },
+    {
+     "species": "Hisuian Arcanine",
+     "item": "Focus Sash",
+     "ability": "Rock Head",
+     "moves": [
+      "Protect",
+      "Extreme Speed",
+      "Flare Blitz",
+      "Head Smash"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "High Horsepower",
+      "Wood Hammer"
+     ]
+    },
+    {
+     "species": "Golurk",
+     "item": "Golurkite",
+     "ability": "Iron Fist",
+     "moves": [
+      "Protect",
+      "Rock Slide",
+      "Poltergeist",
+      "Headlong Rush"
+     ]
+    },
+    {
+     "species": "Farigiraf",
+     "item": "Sitrus Berry",
+     "ability": "Armor Tail",
+     "moves": [
+      "Protect",
+      "Roar",
+      "Trick Room",
+      "Twin Beam"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/mega-golurk-and-m-dragonite-anti-meta"
+   },
+   "firstSeen": "2026-12-13",
+   "lastSeen": "2026-12-13",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
   }
  ]
 }
