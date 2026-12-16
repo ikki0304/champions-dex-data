@@ -1,7 +1,7 @@
 {
- "version": "auto-20261216-0831",
- "updatedAt": "2026-12-16T08:31:32.643Z",
- "lastChangedAt": "2026-12-16T08:31:32.643Z",
+ "version": "auto-20261216-2101",
+ "updatedAt": "2026-12-16T21:01:50.978Z",
+ "lastChangedAt": "2026-12-16T21:01:50.978Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -77667,6 +77667,90 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/858WVX8SRS"
    },
    "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-16",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "FAC010NNXM",
+   "title": "라티쿠치(ha먹밥파라블)",
+   "creator": "aain26078",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Mega Mawile",
+     "item": "Mawilite",
+     "ability": "Huge Power",
+     "moves": [
+      "Play Rough",
+      "Sucker Punch",
+      "Fire Fang",
+      "Swords Dance"
+     ]
+    },
+    {
+     "species": "Archaludon",
+     "item": "Air Balloon",
+     "ability": "Stamina",
+     "moves": [
+      "Flash Cannon",
+      "Dragon Pulse",
+      "Thunderbolt",
+      "Aura Sphere"
+     ]
+    },
+    {
+     "species": "Mega Greninja",
+     "item": "Greninjite",
+     "ability": "Protean",
+     "moves": [
+      "Surf",
+      "Dark Pulse",
+      "Sludge Wave",
+      "Water Shuriken"
+     ]
+    },
+    {
+     "species": "Latias",
+     "item": "Light Clay",
+     "ability": "Levitate",
+     "moves": [
+      "Healing Wish",
+      "Mist Ball",
+      "Light Screen",
+      "Reflect"
+     ]
+    },
+    {
+     "species": "Ceruledge",
+     "item": "Leftovers",
+     "ability": "Flash Fire",
+     "moves": [
+      "Swords Dance",
+      "Poltergeist",
+      "Shadow Sneak",
+      "Bitter Blade"
+     ]
+    },
+    {
+     "species": "Mimikyu",
+     "item": "Lum Berry",
+     "ability": "Disguise",
+     "moves": [
+      "Shadow Sneak",
+      "Swords Dance",
+      "Play Rough",
+      "Shadow Claw"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/FAC010NNXM"
+   },
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
