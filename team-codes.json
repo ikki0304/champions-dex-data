@@ -1,7 +1,7 @@
 {
- "version": "auto-20261217-0549",
- "updatedAt": "2026-12-17T05:49:25.548Z",
- "lastChangedAt": "2026-12-17T05:49:25.548Z",
+ "version": "auto-20261217-1259",
+ "updatedAt": "2026-12-17T12:59:15.875Z",
+ "lastChangedAt": "2026-12-17T12:59:15.875Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -77751,6 +77751,90 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/FAC010NNXM"
    },
    "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "XJ8SCMFJSE",
+   "title": "파괴광선 난사",
+   "creator": "무법자_비에고",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Sneasler",
+     "item": "Normal Gem",
+     "ability": "Unburden",
+     "moves": [
+      "Fake Out",
+      "Close Combat",
+      "Throat Chop",
+      "Dire Claw"
+     ]
+    },
+    {
+     "species": "Latios",
+     "item": "Choice Scarf",
+     "ability": "Levitate",
+     "moves": [
+      "Thunderbolt",
+      "Luster Purge",
+      "Draco Meteor",
+      "Mystical Fire"
+     ]
+    },
+    {
+     "species": "Hisuian Zoroark",
+     "item": "Focus Sash",
+     "ability": "Illusion",
+     "moves": [
+      "Hyper Beam",
+      "Flamethrower",
+      "Focus Blast",
+      "Bitter Malice"
+     ]
+    },
+    {
+     "species": "Kingambit",
+     "item": "Black Glasses",
+     "ability": "Supreme Overlord",
+     "moves": [
+      "Swords Dance",
+      "Sucker Punch",
+      "Iron Head",
+      "Kowtow Cleave"
+     ]
+    },
+    {
+     "species": "Mega Greninja",
+     "item": "Greninjite",
+     "ability": "Protean",
+     "moves": [
+      "Surf",
+      "Sludge Wave",
+      "Ice Beam",
+      "Dark Pulse"
+     ]
+    },
+    {
+     "species": "Mega Metagross",
+     "item": "Metagrossite",
+     "ability": "Tough Claws",
+     "moves": [
+      "Ice Punch",
+      "Body Press",
+      "Iron Defense",
+      "Psychic Fangs"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/XJ8SCMFJSE"
+   },
+   "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
