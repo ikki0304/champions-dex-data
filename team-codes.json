@@ -1,11 +1,11 @@
 {
- "version": "auto-20261217-2202",
- "updatedAt": "2026-12-17T22:02:40.279Z",
- "lastChangedAt": "2026-12-17T12:59:15.875Z",
+ "version": "auto-20261218-0518",
+ "updatedAt": "2026-12-18T05:18:41.908Z",
+ "lastChangedAt": "2026-12-18T05:18:41.908Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
-  "sourcesOk": 3,
+  "sourcesOk": 2,
   "sourcesTotal": 4,
   "log": "collector-log.json"
  },
@@ -72036,7 +72036,7 @@
     "url": "https://pokefeed.app/teams/mega-camerupt-trick-room"
    },
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -73300,7 +73300,7 @@
     "url": "https://pokefeed.app/teams/core-fwg-mega-salamence"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -73384,7 +73384,7 @@
     "url": "https://pokefeed.app/teams/hyper-offense-regidrago-dengo"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -73468,7 +73468,7 @@
     "url": "https://pokefeed.app/teams/dondozo-mega-tatsugiri-glimmora"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -73552,7 +73552,7 @@
     "url": "https://pokefeed.app/teams/sand-regirock-team"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -73805,7 +73805,7 @@
     "url": "https://pokefeed.app/teams/mega-froslass-heatran-by-fede-campo"
    },
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -74142,7 +74142,7 @@
     "url": "https://pokefeed.app/teams/scarfchomp-and-mheatran-with-snow"
    },
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -74226,7 +74226,7 @@
     "url": "https://pokefeed.app/teams/heatran-sand-hyper-offense"
    },
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -76911,7 +76911,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/TM9E0GKSBV"
    },
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "B",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -76995,7 +76995,7 @@
     "url": "https://pokefeed.app/teams/mega-golurk-and-m-dragonite-anti-meta"
    },
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "source-label"
   },
@@ -77079,7 +77079,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/7QSEYU9KAU"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77163,7 +77163,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/YYVU5CQW1J"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77247,7 +77247,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/WBH6EK59YE"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77331,7 +77331,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/UB7UG40U7H"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77415,7 +77415,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/E7H1Y29KG8"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77499,7 +77499,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/0NGDYTFVAM"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77583,7 +77583,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/U8PUCQCD8J"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77667,7 +77667,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/858WVX8SRS"
    },
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77751,7 +77751,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/FAC010NNXM"
    },
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   },
@@ -77835,7 +77835,7 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/XJ8SCMFJSE"
    },
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-18",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
   }
