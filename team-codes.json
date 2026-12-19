@@ -1,7 +1,7 @@
 {
- "version": "auto-20261219-1200",
- "updatedAt": "2026-12-19T12:00:14.267Z",
- "lastChangedAt": "2026-12-19T05:07:53.809Z",
+ "version": "auto-20261219-1701",
+ "updatedAt": "2026-12-19T17:01:31.625Z",
+ "lastChangedAt": "2026-12-19T17:01:31.625Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -77835,6 +77835,90 @@
     "url": "https://op.gg/pokemon-champions/replica-teams/XJ8SCMFJSE"
    },
    "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-19",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "980C46745E",
+   "title": "Pretty good single",
+   "creator": "Garolimo77",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Charizard",
+     "item": "Charizardite X",
+     "ability": "Blaze",
+     "moves": [
+      "Flare Blitz",
+      "Dragon Claw",
+      "Dragon Dance",
+      "Roost"
+     ]
+    },
+    {
+     "species": "Hippowdon",
+     "item": "Sitrus Berry",
+     "ability": "Sand Stream",
+     "moves": [
+      "Earthquake",
+      "Stealth Rock",
+      "Yawn",
+      "Slack Off"
+     ]
+    },
+    {
+     "species": "Golisopod",
+     "item": "Golisopite",
+     "ability": "Emergency Exit",
+     "moves": [
+      "First Impression",
+      "Iron Head",
+      "Aqua Jet",
+      "Sucker Punch"
+     ]
+    },
+    {
+     "species": "Mimikyu",
+     "item": "Life Orb",
+     "ability": "Disguise",
+     "moves": [
+      "Swords Dance",
+      "Wood Hammer",
+      "Shadow Sneak",
+      "Play Rough"
+     ]
+    },
+    {
+     "species": "Meowscarada",
+     "item": "Choice Scarf",
+     "ability": "Protean",
+     "moves": [
+      "Flower Trick",
+      "U-turn",
+      "Knock Off",
+      "Triple Axel"
+     ]
+    },
+    {
+     "species": "Primarina",
+     "item": "Leftovers",
+     "ability": "Torrent",
+     "moves": [
+      "Sparkling Aria",
+      "Aqua Jet",
+      "Moonblast",
+      "Calm Mind"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/980C46745E"
+   },
+   "firstSeen": "2026-12-19",
    "lastSeen": "2026-12-19",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
