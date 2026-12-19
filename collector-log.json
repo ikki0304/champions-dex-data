@@ -1,6 +1,86 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-19T21:15:20.544Z",
+   "finishedAt": "2026-12-19T21:15:39.363Z",
+   "durationMs": 18788,
+   "mode": "incremental",
+   "sourcesOk": 3,
+   "sources": {
+    "OP.GG": {
+     "ok": true,
+     "candidates": 3,
+     "ms": 2453,
+     "stats": {
+      "pages": 2,
+      "builds": 20,
+      "withCodes": 3,
+      "sampleBuildsSkipped": 17,
+      "invalidCodes": 0,
+      "unmappedNames": []
+     }
+    },
+    "ReplicaDex": {
+     "ok": false,
+     "error": "HTTP 429 https://replicadex.com.br/"
+    },
+    "Victory Road": {
+     "ok": true,
+     "candidates": 164,
+     "ms": 18727,
+     "stats": {
+      "pagesFetched": 12,
+      "eventPages": 11,
+      "teams": 164,
+      "pastesFetched": 3,
+      "pastesMerged": 1,
+      "pasteSpeciesMismatch": 2,
+      "mismatchSamples": [
+       {
+        "code": "X9G48T91TN",
+        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
+        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
+       },
+       {
+        "code": "GMHVD1A3NJ",
+        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
+        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
+       }
+      ],
+      "pasteErrors": 0
+     }
+    },
+    "PokeFeed": {
+     "ok": true,
+     "candidates": 9,
+     "ms": 3666,
+     "stats": {
+      "listingPages": 2,
+      "codedTeams": 9,
+      "detailPages": 0,
+      "detailErrors": 0,
+      "seenOnly": 9
+     }
+    }
+   },
+   "totals": {
+    "before": 957,
+    "after": 957,
+    "newTeams": 0,
+    "teamsUpdated": 0,
+    "enrichedToTierA": 0,
+    "tierA": 854,
+    "tierB": 103
+   },
+   "newCodes": [],
+   "enrichedCodes": [],
+   "speciesConflicts": [],
+   "invalidCandidates": 0,
+   "speciesRenamed": 0,
+   "regulationCurrent": "M-D",
+   "warnings": []
+  },
+  {
    "startedAt": "2026-12-19T17:01:31.626Z",
    "finishedAt": "2026-12-19T17:01:50.577Z",
    "durationMs": 18917,
@@ -2455,106 +2535,6 @@
     "LH2L3W8DSU",
     "6F4KSXUMA6",
     "28MUH914N6"
-   ],
-   "enrichedCodes": [],
-   "speciesConflicts": [],
-   "invalidCandidates": 0,
-   "speciesRenamed": 0,
-   "regulationCurrent": "M-D",
-   "warnings": []
-  },
-  {
-   "startedAt": "2026-12-03T07:13:27.083Z",
-   "finishedAt": "2026-12-03T07:13:45.348Z",
-   "durationMs": 18231,
-   "mode": "incremental",
-   "sourcesOk": 4,
-   "sources": {
-    "OP.GG": {
-     "ok": true,
-     "candidates": 3,
-     "ms": 2330,
-     "stats": {
-      "pages": 2,
-      "builds": 20,
-      "withCodes": 3,
-      "sampleBuildsSkipped": 17,
-      "invalidCodes": 0,
-      "unmappedNames": []
-     }
-    },
-    "ReplicaDex": {
-     "ok": true,
-     "candidates": 6,
-     "ms": 658,
-     "stats": {
-      "objects": 6,
-      "teams": 6,
-      "skipped": 0,
-      "note": "ReplicaDex labels all teams M-A; label kept as published"
-     },
-     "newTeams": 6
-    },
-    "Victory Road": {
-     "ok": true,
-     "candidates": 164,
-     "ms": 18151,
-     "stats": {
-      "pagesFetched": 12,
-      "eventPages": 11,
-      "teams": 164,
-      "pastesFetched": 3,
-      "pastesMerged": 1,
-      "pasteSpeciesMismatch": 2,
-      "mismatchSamples": [
-       {
-        "code": "X9G48T91TN",
-        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
-        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
-       },
-       {
-        "code": "GMHVD1A3NJ",
-        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
-        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
-       }
-      ],
-      "pasteErrors": 0
-     }
-    },
-    "PokeFeed": {
-     "ok": true,
-     "candidates": 4,
-     "ms": 8172,
-     "stats": {
-      "listingPages": 1,
-      "codedTeams": 4,
-      "detailPages": 4,
-      "detailErrors": 0,
-      "seenOnly": 0
-     },
-     "newTeams": 4
-    }
-   },
-   "totals": {
-    "before": 896,
-    "after": 906,
-    "newTeams": 10,
-    "teamsUpdated": 167,
-    "enrichedToTierA": 0,
-    "tierA": 805,
-    "tierB": 101
-   },
-   "newCodes": [
-    "U7E9PN72XC",
-    "JEWEGR3QQ8",
-    "K85UFMQ6PP",
-    "1NPF23UM2B",
-    "HJMSV5DUQ2",
-    "57Y28WG4V6",
-    "EAF7RMYLVQ",
-    "PMSPJV2TPF",
-    "P81PSA9NKX",
-    "HJFENYOYN3"
    ],
    "enrichedCodes": [],
    "speciesConflicts": [],
