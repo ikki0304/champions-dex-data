@@ -1,11 +1,11 @@
 {
- "version": "auto-20261221-0536",
- "updatedAt": "2026-12-21T05:36:30.067Z",
+ "version": "auto-20261221-1513",
+ "updatedAt": "2026-12-21T15:13:22.745Z",
  "lastChangedAt": "2026-12-21T05:36:30.067Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
-  "sourcesOk": 3,
+  "sourcesOk": 2,
   "sourcesTotal": 4,
   "log": "collector-log.json"
  },
