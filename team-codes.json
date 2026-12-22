@@ -1,7 +1,7 @@
 {
- "version": "auto-20261222-0031",
- "updatedAt": "2026-12-22T00:31:44.516Z",
- "lastChangedAt": "2026-12-22T00:31:44.516Z",
+ "version": "auto-20261222-1357",
+ "updatedAt": "2026-12-22T13:57:31.903Z",
+ "lastChangedAt": "2026-12-22T13:57:31.903Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -78342,6 +78342,510 @@
    "lastSeen": "2026-12-22",
    "dataTier": "A",
    "regulationBasis": "source-label"
+  },
+  {
+   "code": "Q4BXNRHJAC",
+   "title": "H",
+   "creator": "opgg-developer",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Starmie",
+     "item": "Starminite",
+     "ability": "Natural Cure",
+     "moves": [
+      "Liquidation",
+      "Psycho Cut",
+      "Ice Spinner",
+      "Flip Turn"
+     ]
+    },
+    {
+     "species": "Cinderace",
+     "item": "Wide Lens",
+     "ability": "Libero",
+     "moves": [
+      "Pyro Ball",
+      "High Jump Kick",
+      "Gunk Shot",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Rocky Helmet",
+     "ability": "Rough Skin",
+     "moves": [
+      "Earthquake",
+      "Dragon Tail",
+      "Flamethrower",
+      "Stealth Rock"
+     ]
+    },
+    {
+     "species": "Lucario",
+     "item": "Lucarionite Z",
+     "ability": "Inner Focus",
+     "moves": [
+      "Steel Beam",
+      "Flash Cannon",
+      "Aura Sphere",
+      "Dark Pulse"
+     ]
+    },
+    {
+     "species": "Corviknight",
+     "item": "Leppa Berry",
+     "ability": "Pressure",
+     "moves": [
+      "Brave Bird",
+      "Bulk Up",
+      "Roost",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Meowscarada",
+     "item": "Choice Scarf",
+     "ability": "Protean",
+     "moves": [
+      "Flower Trick",
+      "Triple Axel",
+      "Knock Off",
+      "U-turn"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/Q4BXNRHJAC"
+   },
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "B4V5R7EWMD",
+   "title": "まらかす",
+   "creator": "opgg-developer",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Pelipper",
+     "item": "Damp Rock",
+     "ability": "Drizzle",
+     "moves": [
+      "Hydro Pump",
+      "Hurricane",
+      "Ice Beam",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Swampert",
+     "item": "Swampertite",
+     "ability": "Damp",
+     "moves": [
+      "Wave Crash",
+      "Ice Punch",
+      "Earthquake",
+      "Bulk Up"
+     ]
+    },
+    {
+     "species": "Archaludon",
+     "item": "Chesto Berry",
+     "ability": "Stamina",
+     "moves": [
+      "Dragon Pulse",
+      "Electro Shot",
+      "Flash Cannon",
+      "Rest"
+     ]
+    },
+    {
+     "species": "Scizor",
+     "item": "Choice Band",
+     "ability": "Technician",
+     "moves": [
+      "Bullet Punch",
+      "Close Combat",
+      "Knock Off",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Greninja (Battle Bond)",
+     "item": "Greninjite",
+     "ability": "Battle Bond",
+     "moves": [
+      "Gunk Shot",
+      "Grass Knot",
+      "Dark Pulse",
+      "Ice Beam"
+     ]
+    },
+    {
+     "species": "Tinkaton",
+     "item": "Air Balloon",
+     "ability": "Mold Breaker",
+     "moves": [
+      "Gigaton Hammer",
+      "Thunder Wave",
+      "Encore",
+      "Stealth Rock"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/B4V5R7EWMD"
+   },
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "8EB9L4QQ3A",
+   "title": "せっきー",
+   "creator": "opgg-developer",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Lucario",
+     "item": "Lucarionite Z",
+     "ability": "Inner Focus",
+     "moves": [
+      "Aura Sphere",
+      "Steel Beam",
+      "Dark Pulse",
+      "Nasty Plot"
+     ]
+    },
+    {
+     "species": "Charizard",
+     "item": "Charizardite X",
+     "ability": "Blaze",
+     "moves": [
+      "Flare Blitz",
+      "Dragon Claw",
+      "Thunder Punch",
+      "Dragon Dance"
+     ]
+    },
+    {
+     "species": "Hippowdon",
+     "item": "Sitrus Berry",
+     "ability": "Sand Stream",
+     "moves": [
+      "Earthquake",
+      "Stealth Rock",
+      "Yawn",
+      "Whirlwind"
+     ]
+    },
+    {
+     "species": "Latios",
+     "item": "Choice Scarf",
+     "ability": "Levitate",
+     "moves": [
+      "Draco Meteor",
+      "Luster Purge",
+      "Flip Turn",
+      "Trick"
+     ]
+    },
+    {
+     "species": "Meowscarada",
+     "item": "Focus Sash",
+     "ability": "Overgrow",
+     "moves": [
+      "Flower Trick",
+      "Knock Off",
+      "Triple Axel",
+      "Sucker Punch"
+     ]
+    },
+    {
+     "species": "Primarina",
+     "item": "Assault Vest",
+     "ability": "Torrent",
+     "moves": [
+      "Sparkling Aria",
+      "Moonblast",
+      "Energy Ball",
+      "Aqua Jet"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/8EB9L4QQ3A"
+   },
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "VU931EG5XG",
+   "title": "はらばりー",
+   "creator": "opgg-developer",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Starmie",
+     "item": "Starminite",
+     "ability": "Natural Cure",
+     "moves": [
+      "Aqua Jet",
+      "Flip Turn",
+      "Liquidation",
+      "Psycho Cut"
+     ]
+    },
+    {
+     "species": "Corviknight",
+     "item": "Rocky Helmet",
+     "ability": "Mirror Armor",
+     "moves": [
+      "Brave Bird",
+      "U-turn",
+      "Iron Defense",
+      "Roost"
+     ]
+    },
+    {
+     "species": "Indeedee-M",
+     "item": "Choice Scarf",
+     "ability": "Psychic Surge",
+     "moves": [
+      "Expanding Force",
+      "Mystical Fire",
+      "Trick",
+      "Encore"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Chesto Berry",
+     "ability": "Rough Skin",
+     "moves": [
+      "Earthquake",
+      "Dragon Tail",
+      "Stealth Rock",
+      "Rest"
+     ]
+    },
+    {
+     "species": "Umbreon",
+     "item": "Leftovers",
+     "ability": "Inner Focus",
+     "moves": [
+      "Foul Play",
+      "Yawn",
+      "Moonlight",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Hex",
+      "Sludge Wave",
+      "Will-O-Wisp",
+      "Pain Split"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/VU931EG5XG"
+   },
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "APN9UJMGFX",
+   "title": "バイトせんし",
+   "creator": "opgg-developer",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Rillaboom",
+     "item": "Choice Band",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Drum Beating",
+      "High Horsepower",
+      "U-turn",
+      "Grassy Glide"
+     ]
+    },
+    {
+     "species": "Meganium",
+     "item": "Meganiumite",
+     "ability": "Leaf Guard",
+     "moves": [
+      "Solar Beam",
+      "Dazzling Gleam",
+      "Weather Ball",
+      "Earth Power"
+     ]
+    },
+    {
+     "species": "Skeledirge",
+     "item": "Leftovers",
+     "ability": "Unaware",
+     "moves": [
+      "Torch Song",
+      "Hex",
+      "Yawn",
+      "Slack Off"
+     ]
+    },
+    {
+     "species": "Blaziken",
+     "item": "Blazikenite",
+     "ability": "Speed Boost",
+     "moves": [
+      "Protect",
+      "Flare Blitz",
+      "Close Combat",
+      "Thunder Punch"
+     ]
+    },
+    {
+     "species": "Greninja (Battle Bond)",
+     "item": "Focus Sash",
+     "ability": "Battle Bond",
+     "moves": [
+      "Water Shuriken",
+      "Dark Pulse",
+      "Ice Beam",
+      "Sludge Wave"
+     ]
+    },
+    {
+     "species": "Empoleon",
+     "item": "Sitrus Berry",
+     "ability": "Competitive",
+     "moves": [
+      "Ice Beam",
+      "Flip Turn",
+      "Yawn",
+      "Stealth Rock"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/APN9UJMGFX"
+   },
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "8NGBAGA755",
+   "title": "メタモル",
+   "creator": "opgg-developer",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Hippowdon",
+     "item": "Sitrus Berry",
+     "ability": "Sand Stream",
+     "moves": [
+      "Earthquake",
+      "Stealth Rock",
+      "Yawn",
+      "Whirlwind"
+     ]
+    },
+    {
+     "species": "Lucario",
+     "item": "Lucarionite",
+     "ability": "Inner Focus",
+     "moves": [
+      "Close Combat",
+      "Meteor Mash",
+      "Swords Dance",
+      "Extreme Speed"
+     ]
+    },
+    {
+     "species": "Gyarados",
+     "item": "Assault Vest",
+     "ability": "Intimidate",
+     "moves": [
+      "Temper Flare",
+      "Power Whip",
+      "Avalanche",
+      "Earthquake"
+     ]
+    },
+    {
+     "species": "Clefable",
+     "item": "Clefablite",
+     "ability": "Unaware",
+     "moves": [
+      "Moonblast",
+      "Flamethrower",
+      "Psyshock",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Aegislash",
+     "item": "Choice Band",
+     "ability": "Stance Change",
+     "moves": [
+      "Poltergeist",
+      "Iron Head",
+      "Shadow Sneak",
+      "Sacred Sword"
+     ]
+    },
+    {
+     "species": "Umbreon",
+     "item": "Leftovers",
+     "ability": "Inner Focus",
+     "moves": [
+      "Foul Play",
+      "Wish",
+      "Yawn",
+      "Protect"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/8NGBAGA755"
+   },
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
   }
  ]
 }
