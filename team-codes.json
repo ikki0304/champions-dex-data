@@ -1,7 +1,7 @@
 {
- "version": "auto-20261222-1357",
- "updatedAt": "2026-12-22T13:57:31.903Z",
- "lastChangedAt": "2026-12-22T13:57:31.903Z",
+ "version": "auto-20261222-2303",
+ "updatedAt": "2026-12-22T23:03:26.826Z",
+ "lastChangedAt": "2026-12-22T23:03:26.826Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -78846,6 +78846,90 @@
    "lastSeen": "2026-12-22",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "Q6NRAFLSTD",
+   "title": "CB Garchomp Whimsy Fun",
+   "creator": "htp",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Garchomp",
+     "item": "Choice Band",
+     "ability": "Rough Skin",
+     "moves": [
+      "Dragon Claw",
+      "Rock Slide",
+      "Stomping Tantrum",
+      "Poison Jab"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Shadow Ball",
+      "Protect",
+      "Sludge Bomb",
+      "Disable"
+     ]
+    },
+    {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "moves": [
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "moves": [
+      "Tailwind",
+      "Helping Hand",
+      "Beat Up",
+      "Encore"
+     ]
+    },
+    {
+     "species": "Cobalion",
+     "item": "Assault Vest",
+     "ability": "Justified",
+     "moves": [
+      "Sacred Sword",
+      "Stone Edge",
+      "Iron Head",
+      "Upper Hand"
+     ]
+    },
+    {
+     "species": "Latios",
+     "item": "Latiosite",
+     "ability": "Levitate",
+     "moves": [
+      "Luster Purge",
+      "Draco Meteor",
+      "Protect",
+      "Tailwind"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/cb-garchomp-whimsy-fun"
+   },
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-22",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
   }
  ]
 }
