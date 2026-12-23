@@ -1,7 +1,7 @@
 {
- "version": "auto-20261223-0558",
- "updatedAt": "2026-12-23T05:58:17.333Z",
- "lastChangedAt": "2026-12-23T05:58:17.333Z",
+ "version": "auto-20261223-1344",
+ "updatedAt": "2026-12-23T13:44:45.887Z",
+ "lastChangedAt": "2026-12-23T13:44:45.887Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -79014,6 +79014,90 @@
    "lastSeen": "2026-12-23",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "HF2J87LQGR",
+   "title": "CB Garchomp Whimsy Fun",
+   "creator": "htp",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Garchomp",
+     "item": "Choice Band",
+     "ability": "Rough Skin",
+     "moves": [
+      "Dragon Claw",
+      "Rock Slide",
+      "Stomping Tantrum",
+      "Poison Jab"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Shadow Ball",
+      "Protect",
+      "Sludge Bomb",
+      "Perish Song"
+     ]
+    },
+    {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "moves": [
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "moves": [
+      "Tailwind",
+      "Encore",
+      "Beat Up",
+      "Moonblast"
+     ]
+    },
+    {
+     "species": "Cobalion",
+     "item": "Assault Vest",
+     "ability": "Justified",
+     "moves": [
+      "Sacred Sword",
+      "Stone Edge",
+      "Iron Head",
+      "Upper Hand"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Heatranite",
+     "ability": "Flash Fire",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Magma Storm",
+      "Flash Cannon"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/cb-garchomp-whimsy-fun"
+   },
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-23",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
   }
  ]
 }
