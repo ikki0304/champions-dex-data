@@ -1,6 +1,86 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-24T06:00:00.078Z",
+   "finishedAt": "2026-12-24T06:00:18.479Z",
+   "durationMs": 18361,
+   "mode": "incremental",
+   "sourcesOk": 3,
+   "sources": {
+    "OP.GG": {
+     "ok": true,
+     "candidates": 10,
+     "ms": 5190,
+     "stats": {
+      "pages": 3,
+      "builds": 30,
+      "withCodes": 10,
+      "sampleBuildsSkipped": 20,
+      "invalidCodes": 0,
+      "unmappedNames": []
+     }
+    },
+    "ReplicaDex": {
+     "ok": false,
+     "error": "HTTP 429 https://replicadex.com.br/"
+    },
+    "Victory Road": {
+     "ok": true,
+     "candidates": 164,
+     "ms": 18284,
+     "stats": {
+      "pagesFetched": 12,
+      "eventPages": 11,
+      "teams": 164,
+      "pastesFetched": 3,
+      "pastesMerged": 1,
+      "pasteSpeciesMismatch": 2,
+      "mismatchSamples": [
+       {
+        "code": "X9G48T91TN",
+        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
+        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
+       },
+       {
+        "code": "GMHVD1A3NJ",
+        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
+        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
+       }
+      ],
+      "pasteErrors": 0
+     }
+    },
+    "PokeFeed": {
+     "ok": true,
+     "candidates": 13,
+     "ms": 4272,
+     "stats": {
+      "listingPages": 2,
+      "codedTeams": 13,
+      "detailPages": 0,
+      "detailErrors": 0,
+      "seenOnly": 13
+     }
+    }
+   },
+   "totals": {
+    "before": 971,
+    "after": 971,
+    "newTeams": 0,
+    "teamsUpdated": 187,
+    "enrichedToTierA": 0,
+    "tierA": 868,
+    "tierB": 103
+   },
+   "newCodes": [],
+   "enrichedCodes": [],
+   "speciesConflicts": [],
+   "invalidCandidates": 0,
+   "speciesRenamed": 0,
+   "regulationCurrent": "M-D",
+   "warnings": []
+  },
+  {
    "startedAt": "2026-12-23T22:54:17.365Z",
    "finishedAt": "2026-12-23T22:54:36.943Z",
    "durationMs": 19531,
@@ -2414,89 +2494,6 @@
     "tierB": 102
    },
    "newCodes": [],
-   "enrichedCodes": [],
-   "speciesConflicts": [],
-   "invalidCandidates": 0,
-   "speciesRenamed": 0,
-   "regulationCurrent": "M-D",
-   "warnings": []
-  },
-  {
-   "startedAt": "2026-12-11T15:01:59.106Z",
-   "finishedAt": "2026-12-11T15:02:18.367Z",
-   "durationMs": 19237,
-   "mode": "incremental",
-   "sourcesOk": 3,
-   "sources": {
-    "OP.GG": {
-     "ok": true,
-     "candidates": 24,
-     "ms": 8450,
-     "stats": {
-      "pages": 4,
-      "builds": 40,
-      "withCodes": 24,
-      "sampleBuildsSkipped": 16,
-      "invalidCodes": 0,
-      "unmappedNames": []
-     },
-     "newTeams": 1
-    },
-    "ReplicaDex": {
-     "ok": false,
-     "error": "HTTP 429 https://replicadex.com.br/"
-    },
-    "Victory Road": {
-     "ok": true,
-     "candidates": 164,
-     "ms": 19183,
-     "stats": {
-      "pagesFetched": 12,
-      "eventPages": 11,
-      "teams": 164,
-      "pastesFetched": 3,
-      "pastesMerged": 1,
-      "pasteSpeciesMismatch": 2,
-      "mismatchSamples": [
-       {
-        "code": "X9G48T91TN",
-        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
-        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
-       },
-       {
-        "code": "GMHVD1A3NJ",
-        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
-        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
-       }
-      ],
-      "pasteErrors": 0
-     }
-    },
-    "PokeFeed": {
-     "ok": true,
-     "candidates": 8,
-     "ms": 1950,
-     "stats": {
-      "listingPages": 1,
-      "codedTeams": 8,
-      "detailPages": 0,
-      "detailErrors": 0,
-      "seenOnly": 8
-     }
-    }
-   },
-   "totals": {
-    "before": 942,
-    "after": 943,
-    "newTeams": 1,
-    "teamsUpdated": 195,
-    "enrichedToTierA": 0,
-    "tierA": 841,
-    "tierB": 102
-   },
-   "newCodes": [
-    "TREUB0PS70"
-   ],
    "enrichedCodes": [],
    "speciesConflicts": [],
    "invalidCandidates": 0,
