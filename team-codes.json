@@ -1,7 +1,7 @@
 {
- "version": "auto-20261224-1349",
- "updatedAt": "2026-12-24T13:49:38.424Z",
- "lastChangedAt": "2026-12-24T06:00:00.078Z",
+ "version": "auto-20261224-2251",
+ "updatedAt": "2026-12-24T22:51:07.177Z",
+ "lastChangedAt": "2026-12-24T22:51:07.177Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -79098,6 +79098,90 @@
    "lastSeen": "2026-12-24",
    "dataTier": "A",
    "regulationBasis": "source-label"
+  },
+  {
+   "code": "WLX05WKRBG",
+   "title": "Hidden Sun",
+   "creator": "Chillmon",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Garchomp",
+     "item": "Heat Rock",
+     "ability": "Rough Skin",
+     "moves": [
+      "Sunny Day",
+      "Earthquake",
+      "Dragon Claw",
+      "Stealth Rock"
+     ]
+    },
+    {
+     "species": "Cinderace",
+     "item": "Focus Sash",
+     "ability": "Blaze",
+     "moves": [
+      "Pyro Ball",
+      "Sunny Day",
+      "Court Change",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Mega Delphox",
+     "item": "Delphoxite",
+     "ability": "Levitate",
+     "moves": [
+      "Encore",
+      "Psyshock",
+      "Solar Beam",
+      "Flamethrower"
+     ]
+    },
+    {
+     "species": "Leafeon",
+     "item": "Life Orb",
+     "ability": "Chlorophyll",
+     "moves": [
+      "Swords Dance",
+      "Knock Off",
+      "Leaf Blade",
+      "Solar Blade"
+     ]
+    },
+    {
+     "species": "Mega Salamence",
+     "item": "Salamencite",
+     "ability": "Aerilate",
+     "moves": [
+      "Roost",
+      "Earthquake",
+      "Double-Edge",
+      "Dragon Dance"
+     ]
+    },
+    {
+     "species": "Kingambit",
+     "item": "Assault Vest",
+     "ability": "Supreme Overlord",
+     "moves": [
+      "Sucker Punch",
+      "Kowtow Cleave",
+      "Iron Head",
+      "Low Kick"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/WLX05WKRBG"
+   },
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
   }
  ]
 }
