@@ -1,11 +1,11 @@
 {
- "version": "auto-20261226-1258",
- "updatedAt": "2026-12-26T12:58:43.888Z",
- "lastChangedAt": "2026-12-26T12:58:43.888Z",
+ "version": "auto-20261226-2147",
+ "updatedAt": "2026-12-26T21:47:18.075Z",
+ "lastChangedAt": "2026-12-26T21:47:18.075Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
-  "sourcesOk": 2,
+  "sourcesOk": 3,
   "sourcesTotal": 4,
   "log": "collector-log.json"
  },
@@ -79261,6 +79261,174 @@
    "source": {
     "name": "PokeFeed",
     "url": "https://pokefeed.app/teams/weather-control-perish-trap"
+   },
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
+  },
+  {
+   "code": "QELB580BJG",
+   "title": "Slow Rolling",
+   "creator": "ckokomo",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Slowking",
+     "item": "Mental Herb",
+     "ability": "Oblivious",
+     "moves": [
+      "Trick Room",
+      "Expanding Force",
+      "Scald",
+      "Fire Blast"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Focus Sash",
+     "ability": "Psychic Surge",
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Trick Room"
+     ]
+    },
+    {
+     "species": "Sinistcha",
+     "item": "Rocky Helmet",
+     "ability": "Hospitality",
+     "moves": [
+      "Matcha Gotcha",
+      "Rage Powder",
+      "Protect",
+      "Trick Room"
+     ]
+    },
+    {
+     "species": "Golisopod",
+     "item": "Golisopite",
+     "ability": "Emergency Exit",
+     "moves": [
+      "Leech Life",
+      "Iron Head",
+      "Drill Run",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Kingambit",
+     "item": "Life Orb",
+     "ability": "Defiant",
+     "moves": [
+      "Sucker Punch",
+      "Kowtow Cleave",
+      "Protect",
+      "Iron Head"
+     ]
+    },
+    {
+     "species": "Torkoal",
+     "item": "Charcoal",
+     "ability": "Drought",
+     "moves": [
+      "Eruption",
+      "Earth Power",
+      "Solar Beam",
+      "Protect"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/slow-rolling"
+   },
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
+  },
+  {
+   "code": "6VW1A2C9CP",
+   "title": "Turning Tide",
+   "creator": "ckokomo",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "Wood Hammer",
+      "High Horsepower"
+     ]
+    },
+    {
+     "species": "Gholdengo",
+     "item": "Leftovers",
+     "ability": "Good as Gold",
+     "moves": [
+      "Shadow Ball",
+      "Make It Rain",
+      "Protect",
+      "Nasty Plot"
+     ]
+    },
+    {
+     "species": "Grimmsnarl",
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "moves": [
+      "Light Screen",
+      "Reflect",
+      "Parting Shot",
+      "Spirit Break"
+     ]
+    },
+    {
+     "species": "Armarouge",
+     "item": "Weakness Policy",
+     "ability": "Flash Fire",
+     "moves": [
+      "Heat Wave",
+      "Psychic",
+      "Protect",
+      "Wide Guard"
+     ]
+    },
+    {
+     "species": "Manectric",
+     "item": "Manectite",
+     "ability": "Lightning Rod",
+     "moves": [
+      "Thunderbolt",
+      "Volt Switch",
+      "Overheat",
+      "Snarl"
+     ]
+    },
+    {
+     "species": "Hydreigon",
+     "item": "White Herb",
+     "ability": "Levitate",
+     "moves": [
+      "Dark Pulse",
+      "Draco Meteor",
+      "Tailwind",
+      "Protect"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/turning-tide"
    },
    "firstSeen": "2026-12-26",
    "lastSeen": "2026-12-26",
