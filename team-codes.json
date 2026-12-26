@@ -1,11 +1,11 @@
 {
- "version": "auto-20261226-0550",
- "updatedAt": "2026-12-26T05:50:14.918Z",
- "lastChangedAt": "2026-12-26T05:50:14.918Z",
+ "version": "auto-20261226-1258",
+ "updatedAt": "2026-12-26T12:58:43.888Z",
+ "lastChangedAt": "2026-12-26T12:58:43.888Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
-  "sourcesOk": 3,
+  "sourcesOk": 2,
   "sourcesTotal": 4,
   "log": "collector-log.json"
  },
@@ -79182,6 +79182,90 @@
    "lastSeen": "2026-12-26",
    "dataTier": "A",
    "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "AGE52UVPGV",
+   "title": "Weather Control Perish Trap",
+   "creator": "moose",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Tyranitar",
+     "item": "Tyranitarite",
+     "ability": "Sand Stream",
+     "moves": [
+      "Dragon Dance",
+      "Protect",
+      "Rock Slide",
+      "Knock Off"
+     ]
+    },
+    {
+     "species": "Excadrill",
+     "item": "Focus Sash",
+     "ability": "Sand Rush",
+     "moves": [
+      "Earthquake",
+      "Iron Head",
+      "High Horsepower",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Alolan Ninetales",
+     "item": "Never-Melt Ice",
+     "ability": "Snow Warning",
+     "moves": [
+      "Protect",
+      "Blizzard",
+      "Encore",
+      "Aurora Veil"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Occa Berry",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Grassy Glide",
+      "Protect",
+      "U-turn",
+      "Fake Out"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Perish Song",
+      "Protect",
+      "Shadow Ball",
+      "Sludge Bomb"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "moves": [
+      "Flare Blitz",
+      "Fake Out",
+      "Parting Shot",
+      "Protect"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/weather-control-perish-trap"
+   },
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
   }
  ]
 }
