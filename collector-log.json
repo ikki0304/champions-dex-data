@@ -1,6 +1,86 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-27T22:14:30.502Z",
+   "finishedAt": "2026-12-27T22:14:49.115Z",
+   "durationMs": 18572,
+   "mode": "incremental",
+   "sourcesOk": 3,
+   "sources": {
+    "OP.GG": {
+     "ok": true,
+     "candidates": 10,
+     "ms": 5225,
+     "stats": {
+      "pages": 3,
+      "builds": 30,
+      "withCodes": 10,
+      "sampleBuildsSkipped": 20,
+      "invalidCodes": 0,
+      "unmappedNames": []
+     }
+    },
+    "ReplicaDex": {
+     "ok": false,
+     "error": "HTTP 429 https://replicadex.com.br/"
+    },
+    "Victory Road": {
+     "ok": true,
+     "candidates": 164,
+     "ms": 18491,
+     "stats": {
+      "pagesFetched": 12,
+      "eventPages": 11,
+      "teams": 164,
+      "pastesFetched": 3,
+      "pastesMerged": 1,
+      "pasteSpeciesMismatch": 2,
+      "mismatchSamples": [
+       {
+        "code": "X9G48T91TN",
+        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
+        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
+       },
+       {
+        "code": "GMHVD1A3NJ",
+        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
+        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
+       }
+      ],
+      "pasteErrors": 0
+     }
+    },
+    "PokeFeed": {
+     "ok": true,
+     "candidates": 16,
+     "ms": 4579,
+     "stats": {
+      "listingPages": 2,
+      "codedTeams": 16,
+      "detailPages": 0,
+      "detailErrors": 0,
+      "seenOnly": 16
+     }
+    }
+   },
+   "totals": {
+    "before": 975,
+    "after": 975,
+    "newTeams": 0,
+    "teamsUpdated": 0,
+    "enrichedToTierA": 0,
+    "tierA": 872,
+    "tierB": 103
+   },
+   "newCodes": [],
+   "enrichedCodes": [],
+   "speciesConflicts": [],
+   "invalidCandidates": 0,
+   "speciesRenamed": 0,
+   "regulationCurrent": "M-D",
+   "warnings": []
+  },
+  {
    "startedAt": "2026-12-27T13:12:40.640Z",
    "finishedAt": "2026-12-27T13:13:00.832Z",
    "durationMs": 20156,
@@ -2396,64 +2476,6 @@
     "after": 956,
     "newTeams": 0,
     "teamsUpdated": 164,
-    "enrichedToTierA": 0,
-    "tierA": 853,
-    "tierB": 103
-   },
-   "newCodes": [],
-   "enrichedCodes": [],
-   "speciesConflicts": [],
-   "invalidCandidates": 0,
-   "speciesRenamed": 0,
-   "regulationCurrent": "M-D",
-   "warnings": []
-  },
-  {
-   "startedAt": "2026-12-18T05:18:41.908Z",
-   "finishedAt": "2026-12-18T05:19:22.475Z",
-   "durationMs": 40542,
-   "mode": "incremental",
-   "sourcesOk": 2,
-   "sources": {
-    "OP.GG": {
-     "ok": true,
-     "candidates": 11,
-     "ms": 4130,
-     "stats": {
-      "pages": 3,
-      "builds": 30,
-      "withCodes": 11,
-      "sampleBuildsSkipped": 19,
-      "invalidCodes": 0,
-      "unmappedNames": []
-     }
-    },
-    "ReplicaDex": {
-     "ok": false,
-     "error": "HTTP 429 https://replicadex.com.br/"
-    },
-    "Victory Road": {
-     "ok": false,
-     "error": "fetch failed"
-    },
-    "PokeFeed": {
-     "ok": true,
-     "candidates": 9,
-     "ms": 4382,
-     "stats": {
-      "listingPages": 2,
-      "codedTeams": 9,
-      "detailPages": 0,
-      "detailErrors": 0,
-      "seenOnly": 9
-     }
-    }
-   },
-   "totals": {
-    "before": 956,
-    "after": 956,
-    "newTeams": 0,
-    "teamsUpdated": 20,
     "enrichedToTierA": 0,
     "tierA": 853,
     "tierB": 103
