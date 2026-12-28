@@ -1,6 +1,86 @@
 {
  "runs": [
   {
+   "startedAt": "2026-12-28T22:25:08.158Z",
+   "finishedAt": "2026-12-28T22:25:26.570Z",
+   "durationMs": 18377,
+   "mode": "incremental",
+   "sourcesOk": 3,
+   "sources": {
+    "OP.GG": {
+     "ok": true,
+     "candidates": 8,
+     "ms": 3326,
+     "stats": {
+      "pages": 2,
+      "builds": 20,
+      "withCodes": 8,
+      "sampleBuildsSkipped": 12,
+      "invalidCodes": 0,
+      "unmappedNames": []
+     }
+    },
+    "ReplicaDex": {
+     "ok": false,
+     "error": "HTTP 429 https://replicadex.com.br/"
+    },
+    "Victory Road": {
+     "ok": true,
+     "candidates": 164,
+     "ms": 18301,
+     "stats": {
+      "pagesFetched": 12,
+      "eventPages": 11,
+      "teams": 164,
+      "pastesFetched": 3,
+      "pastesMerged": 1,
+      "pasteSpeciesMismatch": 2,
+      "mismatchSamples": [
+       {
+        "code": "X9G48T91TN",
+        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
+        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
+       },
+       {
+        "code": "GMHVD1A3NJ",
+        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
+        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
+       }
+      ],
+      "pasteErrors": 0
+     }
+    },
+    "PokeFeed": {
+     "ok": true,
+     "candidates": 16,
+     "ms": 4383,
+     "stats": {
+      "listingPages": 2,
+      "codedTeams": 16,
+      "detailPages": 0,
+      "detailErrors": 0,
+      "seenOnly": 16
+     }
+    }
+   },
+   "totals": {
+    "before": 976,
+    "after": 976,
+    "newTeams": 0,
+    "teamsUpdated": 0,
+    "enrichedToTierA": 0,
+    "tierA": 873,
+    "tierB": 103
+   },
+   "newCodes": [],
+   "enrichedCodes": [],
+   "speciesConflicts": [],
+   "invalidCandidates": 0,
+   "speciesRenamed": 0,
+   "regulationCurrent": "M-D",
+   "warnings": []
+  },
+  {
    "startedAt": "2026-12-28T06:24:10.273Z",
    "finishedAt": "2026-12-28T06:24:28.508Z",
    "durationMs": 18200,
@@ -2399,86 +2479,6 @@
     "after": 956,
     "newTeams": 0,
     "teamsUpdated": 186,
-    "enrichedToTierA": 0,
-    "tierA": 853,
-    "tierB": 103
-   },
-   "newCodes": [],
-   "enrichedCodes": [],
-   "speciesConflicts": [],
-   "invalidCandidates": 0,
-   "speciesRenamed": 0,
-   "regulationCurrent": "M-D",
-   "warnings": []
-  },
-  {
-   "startedAt": "2026-12-18T21:57:29.319Z",
-   "finishedAt": "2026-12-18T21:57:48.139Z",
-   "durationMs": 18783,
-   "mode": "incremental",
-   "sourcesOk": 3,
-   "sources": {
-    "OP.GG": {
-     "ok": true,
-     "candidates": 10,
-     "ms": 4457,
-     "stats": {
-      "pages": 3,
-      "builds": 30,
-      "withCodes": 10,
-      "sampleBuildsSkipped": 20,
-      "invalidCodes": 0,
-      "unmappedNames": []
-     }
-    },
-    "ReplicaDex": {
-     "ok": false,
-     "error": "HTTP 429 https://replicadex.com.br/"
-    },
-    "Victory Road": {
-     "ok": true,
-     "candidates": 164,
-     "ms": 18707,
-     "stats": {
-      "pagesFetched": 12,
-      "eventPages": 11,
-      "teams": 164,
-      "pastesFetched": 3,
-      "pastesMerged": 1,
-      "pasteSpeciesMismatch": 2,
-      "mismatchSamples": [
-       {
-        "code": "X9G48T91TN",
-        "table": "basculegion|charizard|gardevoir|indeedee|sneasler|venusaur",
-        "paste": "dragonite|gengar|incineroar|rillaboom|scrafty|snorlax"
-       },
-       {
-        "code": "GMHVD1A3NJ",
-        "table": "floette|incineroar|kingambit|rillaboom|salamence|sneasler",
-        "paste": "basculegion|hisuian-arcanine|kingambit|rillaboom|salamence|sneasler"
-       }
-      ],
-      "pasteErrors": 0
-     }
-    },
-    "PokeFeed": {
-     "ok": true,
-     "candidates": 9,
-     "ms": 5220,
-     "stats": {
-      "listingPages": 2,
-      "codedTeams": 9,
-      "detailPages": 0,
-      "detailErrors": 0,
-      "seenOnly": 9
-     }
-    }
-   },
-   "totals": {
-    "before": 956,
-    "after": 956,
-    "newTeams": 0,
-    "teamsUpdated": 0,
     "enrichedToTierA": 0,
     "tierA": 853,
     "tierB": 103
