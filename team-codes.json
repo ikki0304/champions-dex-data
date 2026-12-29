@@ -1,7 +1,7 @@
 {
- "version": "auto-20261229-0701",
- "updatedAt": "2026-12-29T07:01:49.977Z",
- "lastChangedAt": "2026-12-29T07:01:49.977Z",
+ "version": "auto-20261229-1955",
+ "updatedAt": "2026-12-29T19:55:45.657Z",
+ "lastChangedAt": "2026-12-29T19:55:45.657Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -79517,6 +79517,60 @@
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-29",
    "dataTier": "A",
+   "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "1234567890",
+   "title": "Zgreg",
+   "creator": "Leonard7",
+   "format": "singles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Garchomp",
+     "item": null,
+     "ability": "Rough Skin",
+     "moves": null
+    },
+    {
+     "species": "Pikachu",
+     "item": null,
+     "ability": "Lightning Rod",
+     "moves": null
+    },
+    {
+     "species": "Dragonite",
+     "item": null,
+     "ability": "Inner Focus",
+     "moves": null
+    },
+    {
+     "species": "Feraligatr",
+     "item": null,
+     "ability": "Sheer Force",
+     "moves": null
+    },
+    {
+     "species": "Tyranitar",
+     "item": null,
+     "ability": "Sand Stream",
+     "moves": null
+    },
+    {
+     "species": "Aegislash",
+     "item": null,
+     "ability": "Stance Change",
+     "moves": null
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "OP.GG",
+    "url": "https://op.gg/pokemon-champions/replica-teams/1234567890"
+   },
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29",
+   "dataTier": "B",
    "regulationBasis": "inferred-from-submission-date"
   }
  ]
