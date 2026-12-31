@@ -1,7 +1,7 @@
 {
- "version": "auto-20261231-1438",
- "updatedAt": "2026-12-31T14:38:47.557Z",
- "lastChangedAt": "2026-12-31T06:16:19.380Z",
+ "version": "auto-20261231-2334",
+ "updatedAt": "2026-12-31T23:34:37.827Z",
+ "lastChangedAt": "2026-12-31T23:34:37.827Z",
  "regulationCurrent": "M-D",
  "collector": {
   "schedule": "every 6 hours (GitHub Actions)",
@@ -79572,6 +79572,90 @@
    "lastSeen": "2026-12-31",
    "dataTier": "B",
    "regulationBasis": "inferred-from-submission-date"
+  },
+  {
+   "code": "FXXS4BG19Q",
+   "title": "Oata!",
+   "creator": "snarblox",
+   "format": "doubles",
+   "regulation": "M-D",
+   "members": [
+    {
+     "species": "Overqwil",
+     "item": "Leftovers",
+     "ability": "Intimidate",
+     "moves": [
+      "Minimize",
+      "Stockpile",
+      "Swords Dance",
+      "Crunch"
+     ]
+    },
+    {
+     "species": "Latios",
+     "item": "Focus Sash",
+     "ability": "Levitate",
+     "moves": [
+      "Simple Beam",
+      "Draco Meteor",
+      "Ally Switch",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Flamigo",
+     "item": "Life Orb",
+     "ability": "Costar",
+     "moves": [
+      "Close Combat",
+      "Dual Wingbeat",
+      "Detect",
+      "Wide Guard"
+     ]
+    },
+    {
+     "species": "Sinistcha",
+     "item": "Rocky Helmet",
+     "ability": "Hospitality",
+     "moves": [
+      "Matcha Gotcha",
+      "Rage Powder",
+      "Life Dew",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "moves": [
+      "Flare Blitz",
+      "Taunt",
+      "Parting Shot",
+      "Fake Out"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Shadow Ball",
+      "Sludge Bomb",
+      "Psych Up",
+      "Protect"
+     ]
+    }
+   ],
+   "event": null,
+   "source": {
+    "name": "PokeFeed",
+    "url": "https://pokefeed.app/teams/oata"
+   },
+   "firstSeen": "2026-12-31",
+   "lastSeen": "2026-12-31",
+   "dataTier": "A",
+   "regulationBasis": "source-label"
   }
  ]
 }
